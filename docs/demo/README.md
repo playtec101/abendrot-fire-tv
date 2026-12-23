@@ -4,7 +4,7 @@ Die folgenden Bilder sind synthetische Ansichten zur Veranschaulichung des Funkt
 ## Hauptansicht
 ![Fiktive Hauptansicht](abendrot-hauptansicht-demo.png)
 
-Klassisch wechselt die Ansicht, das HA-Haus öffnet die Smart-Home-Bedienung, das Zahnrad führt zu Einstellungen.
+Klassisch wechselt die Ansicht, das HA-Haus öffnet die Smart-Home-Bedienung, das Zahnrad öffnet die Fire-TV-Einstellungen.
 
 ## Smart-Home-Bedienung
 ![Fiktive Bedienansicht](abendrot-smart-home-demo.png)
@@ -14,4 +14,4 @@ Beispiel für die Steuerung der eingebundenen Geräte vom Fire TV mittels Fernbe
 ## Ladezustand
 ![Fiktiver Ladezustand](abendrot-ladevorgang-demo.png)
 
-Bei laufendem Ladevorgang oder aktiver Wallbox erscheint zusätzlich zur Energieleiste der Ladebalken. Er zeigt Akkustand und Ladeleistung, hinzugefügte kWh und voraussichtliches Ladeende, soweit die entsprechenden Daten verfügbar sind. Der vollständige neutrale Nachbau wird in der Projektanleitung noch ergänzt.
+Der Ladebalken erscheint in der Hauptansicht automatisch NUR bei aktivem Ladevorgang (bzw. aktiver Wallbox als Fallback). Ohne Laden ist die linke Fahrzeuganzeige ausgeblendet; die rechte Energieleiste bleibt sichtbar. Er zeigt Akkustand und Ladeleistung, hinzugefügte kWh und voraussichtliches Ladeende, soweit die entsprechenden Daten verfügbar sind. Der vollständige neutrale Nachbau wird in der Projektanleitung noch ergänzt.
